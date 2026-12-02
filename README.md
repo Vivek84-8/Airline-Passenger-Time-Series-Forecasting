@@ -82,6 +82,10 @@ The metrics are expressed in the dataset's passenger units (thousands of passeng
 
 ## Future Forecast
 
+The chart below shows the historical passenger trend alongside the SARIMA forecast for January–December 1961.
+
+![Historical passenger demand and final 12-month forecast](images/final-forecast.png)
+
 After evaluation, the selected model was refitted using all 144 historical observations to forecast January–December 1961.
 
 | Month | Forecasted passengers (thousands) |
